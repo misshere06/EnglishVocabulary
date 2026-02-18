@@ -24,4 +24,4 @@ C:\Users\ВАШ_ПОЛЬЗОВАТЕЛЬ\AppData\Roaming\VocabularyMaster\
 
 ═══════════════════════════════════════════════
 
-АВТОР: k1ndnes_s githab: 
+АВТОР: k1ndnes_s githab: https://github.com/misshere06/EnglishVocabulary
